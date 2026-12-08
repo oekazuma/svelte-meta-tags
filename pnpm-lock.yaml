@@ -193,7 +193,7 @@ catalogs:
       specifier: ^8.0.1
       version: 8.0.1
     '@sveltejs/kit':
-      specifier: ^3.4.1
+      specifier: ^3.5.0
       version: 3.5.0
     '@sveltejs/package':
       specifier: ^3.0.3
