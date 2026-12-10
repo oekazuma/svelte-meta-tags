@@ -41,4 +41,4 @@ overrides:
   # node-pre-gyp (as of 2.0.3) still asks for tar ^7, which has no patched release. tar 8 changed the
   # extract/create API that node-pre-gyp's install/package commands use, but @vercel/nft only calls its
   # binary lookup, which never loads tar. Drop this once node-pre-gyp depends on tar 8.
-  '@mapbox/node-pre-gyp>tar': ^8.1.3
+  '@mapbox/node-pre-gyp>tar': ^8.1.4
