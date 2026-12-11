@@ -193,8 +193,8 @@ catalogs:
       specifier: ^8.0.1
       version: 8.0.1
     '@sveltejs/kit':
-      specifier: ^3.5.1
-      version: 3.5.1
+      specifier: ^3.5.2
+      version: 3.5.2
     '@sveltejs/package':
       specifier: ^3.0.3
       version: 3.0.3
@@ -275,10 +275,10 @@ importers:
     devDependencies:
       '@sveltejs/adapter-auto':
         specifier: 'catalog:'
-        version: 8.0.1(@sveltejs/kit@3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))
+        version: 8.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))
       '@sveltejs/kit':
         specifier: 'catalog:'
-        version: 3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
+        version: 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       '@sveltejs/vite-plugin-svelte':
         specifier: 'catalog:'
         version: 7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
@@ -309,10 +309,10 @@ importers:
     devDependencies:
       '@sveltejs/adapter-auto':
         specifier: 'catalog:'
-        version: 8.0.1(@sveltejs/kit@3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))
+        version: 8.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))
       '@sveltejs/kit':
         specifier: 'catalog:'
-        version: 3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
+        version: 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       '@sveltejs/package':
         specifier: 'catalog:'
         version: 3.0.3(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
@@ -345,10 +345,10 @@ importers:
         version: 1.65.2
       '@sveltejs/adapter-auto':
         specifier: 'catalog:'
-        version: 8.0.1(@sveltejs/kit@3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))
+        version: 8.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))
       '@sveltejs/kit':
         specifier: 'catalog:'
-        version: 3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
+        version: 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
       '@sveltejs/vite-plugin-svelte':
         specifier: 'catalog:'
         version: 7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
@@ -1947,8 +1947,8 @@ packages:
     peerDependencies:
       '@sveltejs/kit': ^3.0.0-next.0
 
-  '@sveltejs/kit@3.5.1':
-    resolution: {integrity: sha512-2QSanT2LVQmv01SkU706JpujYgNBEySLVvc46lOeBg/tOJUDN/OdLmIKACLUC98H7A46vO/RS/EzixPx47r6AQ==}
+  '@sveltejs/kit@3.5.2':
+    resolution: {integrity: sha512-NOUA60hur0QRbMbIRtBklUuhm6X4h3xi206E675OEiShd6X1rQvBgvmJm8ERpkV/DMt4hTGdqPgMklPAaH0gjw==}
     engines: {node: '>=22.17'}
     hasBin: true
     peerDependencies:
@@ -7072,11 +7072,11 @@ snapshots:
     dependencies:
       acorn: 8.19.0
 
-  '@sveltejs/adapter-auto@8.0.1(@sveltejs/kit@3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))':
+  '@sveltejs/adapter-auto@8.0.1(@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3))':
     dependencies:
-      '@sveltejs/kit': 3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
+      '@sveltejs/kit': 3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)
 
-  '@sveltejs/kit@3.5.1(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)':
+  '@sveltejs/kit@3.5.2(@sveltejs/vite-plugin-svelte@7.3.3(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0)))(@voidzero-dev/vite-plus-core@8.3.8000(@types/node@22.20.7)(@volar/typescript@2.4.31(typescript@6.0.3))(jiti@2.7.0)(publint@0.3.25)(typescript@6.0.3)(yaml@2.9.1))(svelte@5.60.2(@typescript-eslint/types@8.75.0))(typescript@6.0.3)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.1.1
