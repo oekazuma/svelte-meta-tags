@@ -22,7 +22,7 @@ catalog:
   eslint: ^10.17.0
   eslint-plugin-svelte: ^3.24.1
   publint: ^0.3.25
-  svelte: ^5.60.2
+  svelte: ^5.61.0
   svelte-check: ^4.8.0
   typescript: ^6.0.3
   typescript-eslint: ^8.75.0
