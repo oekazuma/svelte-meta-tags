@@ -25,7 +25,7 @@ catalog:
   svelte: ^5.61.0
   svelte-check: ^4.8.0
   typescript: ^6.0.3
-  typescript-eslint: ^8.75.0
+  typescript-eslint: ^8.76.0
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
   vite-plus: 1.7.0
 overrides:
