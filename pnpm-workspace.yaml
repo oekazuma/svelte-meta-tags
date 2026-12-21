@@ -13,7 +13,7 @@ allowBuilds:
 
 catalog:
   '@changesets/cli': ^3.2.0
-  '@playwright/test': ^1.66.0
+  '@playwright/test': ^1.66.1
   '@sveltejs/adapter-auto': ^8.0.1
   '@sveltejs/kit': ^3.5.3
   '@sveltejs/package': ^3.0.3
