@@ -15,15 +15,15 @@ catalog:
   '@changesets/cli': ^3.2.0
   '@playwright/test': ^1.66.1
   '@sveltejs/adapter-auto': ^10.0.0
-  '@sveltejs/kit': ^3.5.3
+  '@sveltejs/kit': ^3.6.0
   '@sveltejs/package': ^3.0.3
-  '@sveltejs/vite-plugin-svelte': ^7.3.3
+  '@sveltejs/vite-plugin-svelte': ^7.4.0
   blume: ^2.3.2
   eslint: ^10.17.0
   eslint-plugin-svelte: ^3.24.1
   publint: ^0.3.25
   svelte: ^5.63.0
-  svelte-check: ^4.8.1
+  svelte-check: ^4.8.2
   typescript: ^6.0.3
   typescript-eslint: ^8.77.0
   vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
