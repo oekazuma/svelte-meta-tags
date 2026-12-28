@@ -237,7 +237,7 @@ overrides:
   vite@*: npm:@voidzero-dev/vite-plus-core@8.4.4001
   '@vercel/routing-utils>path-to-regexp': ^6.3.0
   '@tailwindcss/typography>postcss-selector-parser': ^6.1.6
-  '@mapbox/node-pre-gyp>tar': ^8.2.0
+  '@mapbox/node-pre-gyp>tar': ^8.2.1
 
 importers:
 
@@ -4887,8 +4887,8 @@ packages:
     resolution: {integrity: sha512-PLvwBVHOkT+I3o03s88ZTNf9xid1+7kS5qGKxIXUsC8iEfpmvRYCzptLiajDcpbS8tVmMUlAFQk9NdgF1UUQWA==}
     engines: {node: '>=6'}
 
-  tar@8.2.0:
-    resolution: {integrity: sha512-vxGfN5kBxjZVoLlDE+kbbPdhK1rwJNuY4mnltxJwXEaaxm4lxL6NfAmPdZtfPfSFnzfx61PRypIhthZrjI+U8g==}
+  tar@8.2.1:
+    resolution: {integrity: sha512-UEFA/1FvBZJDftJjqng+aNGmjCOno9kKg2dpKeXDFwn08CwPCfkPOsVj1ChABiMDs/BMPvRMo11KAsKAxh+C5A==}
     engines: {node: '>=22'}
 
   thenify-all@1.6.0:
@@ -6206,7 +6206,7 @@ snapshots:
       node-fetch: 2.7.0
       nopt: 8.1.0
       semver: 7.8.6
-      tar: 8.2.0
+      tar: 8.2.1
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -9951,7 +9951,7 @@ snapshots:
 
   tapable@2.3.6: {}
 
-  tar@8.2.0: {}
+  tar@8.2.1: {}
 
   thenify-all@1.6.0:
     dependencies:
