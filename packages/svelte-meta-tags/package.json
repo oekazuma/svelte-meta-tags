@@ -52,23 +52,23 @@
   },
   "exports": {
     "./JsonLd.svelte": {
-      "types": "./dist/JsonLd.svelte.d.ts",
-      "svelte": "./dist/JsonLd.svelte"
+      "types": "./dist/types/JsonLd.d.svelte.ts",
+      "svelte": "./dist/src/JsonLd.svelte"
     },
     "./MetaTags.svelte": {
-      "types": "./dist/MetaTags.svelte.d.ts",
-      "svelte": "./dist/MetaTags.svelte"
+      "types": "./dist/types/MetaTags.d.svelte.ts",
+      "svelte": "./dist/src/MetaTags.svelte"
     },
     ".": {
-      "types": "./dist/index.d.ts",
-      "svelte": "./dist/index.js"
+      "types": "./dist/types/index.d.ts",
+      "svelte": "./dist/src/index.js"
     }
   },
   "files": [
     "dist"
   ],
-  "svelte": "./dist/index.js",
-  "types": "./dist/index.d.ts",
+  "svelte": "./dist/src/index.js",
+  "types": "./dist/types/index.d.ts",
   "imports": {
     "#lib": "./src/lib/index.ts",
     "#lib/*": "./src/lib/*"
