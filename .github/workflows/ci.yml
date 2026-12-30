@@ -13,7 +13,7 @@ on:
       - '.changeset/**'
       - '.vscode/**'
       - '**/.github/**/*.md'
-  # release.yml starts it on the Version Packages branch: a pull request opened with GITHUB_TOKEN triggers no workflow
+  # release.yml starts it on the Version Packages branch, where the pull_request run waits for approval
   workflow_dispatch:
 
 concurrency:
