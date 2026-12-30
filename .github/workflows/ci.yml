@@ -13,6 +13,8 @@ on:
       - '.changeset/**'
       - '.vscode/**'
       - '**/.github/**/*.md'
+  # release.yml starts it on the Version Packages branch, where the pull_request run waits for approval
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}

@@ -12,6 +12,7 @@ jobs:
       contents: write # to create release (changesets/action)
       id-token: write # OpenID Connect token needed for provenance
       pull-requests: write # to create pull request (changesets/action)
+      actions: write # to start CI on the Version Packages branch
     name: Release
     runs-on: ubuntu-latest
     steps:
@@ -19,11 +20,17 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Vite+ and dependencies
         uses: $/.github/workflows/setup-vp
-      # GitHub holds the CI run of a pull request opened with GITHUB_TOKEN until someone with write access
-      # approves it, so the Version Packages pull request stays blocked until then
       - name: Create Release Pull Request or Publish to npm
+        id: changesets
         uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         with:
           publish-script: vp run release
         env:
           NPM_CONFIG_PROVENANCE: true
+      # the Version Packages pull request is opened with GITHUB_TOKEN, so its own CI run waits for approval;
+      # workflow_dispatch runs the checks without it, but the pull request still shows as blocked
+      - name: Run CI on the Version Packages pull request
+        if: steps.changesets.outputs.pr-number != ''
+        run: gh workflow run ci.yml --ref "changeset-release/${GITHUB_REF_NAME}"
+        env:
+          GH_TOKEN: ${{ github.token }}
