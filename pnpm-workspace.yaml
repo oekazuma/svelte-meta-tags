@@ -24,7 +24,7 @@ catalog:
   publint: ^0.3.25
   svelte: ^5.63.1
   svelte-check: ^4.8.2
-  typescript: ^6.0.3
+  typescript: ^7.1.2
   typescript-eslint: ^8.79.0
   vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
   vite-plus: 1.12.0
